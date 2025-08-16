@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device width, intial-scale=1.0">
+        <link rel="stylesheet" href="act.css">
+        <title>Login Form</title>
+    </head>
+    <body>
+       
+        <form onsubmit="return validateForm()" method="post" action="login.php">
+        <div class="Form">
+         <h1>LOGIN FORM</h1>   
+            <div class="formFill">
+                <Label>ID</Label>
+                <input type="text" ID="ID"  name= "ID" placeholder="Enter ID" required>
+            </div>
+            <div class="formFill">
+                <Label>Password</Label>
+                <input type="Password" id="Password" name= "Password" placeholder="Enter your Password" required>
+            </div>
+            <button type="submit">Login</button>
+        </div>
+           </form>
+            <script src="login.js"></script>
+    </body>
+</html>
